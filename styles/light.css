@@ -1,0 +1,31 @@
+:root.theme-light {
+  --page-bg: #fff2fb;
+  --page-cover: url(../images/cover-image-light.png);
+  --ink: #353430;
+  --label: #353430;
+  --marker: #ff8ccb;
+  --brand: #ffc2e7;
+  --brand-shadow: #ff0070;
+  --marker-bg: #ff8ccb;
+  --marker-ink: #353430;
+  --frame: #353430;
+  --control-hover: rgb(53 52 48 / 40%);
+  --rec-visible: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --page-bg: #fff2fb;
+    --page-cover: url(../images/cover-image-light.png);
+    --ink: #353430;
+    --label: #353430;
+    --marker: #ff8ccb;
+    --brand: #ffc2e7;
+    --brand-shadow: #ff0070;
+    --marker-bg: #ff8ccb;
+    --marker-ink: #353430;
+    --frame: #353430;
+    --control-hover: rgb(53 52 48 / 40%);
+    --rec-visible: none;
+  }
+}

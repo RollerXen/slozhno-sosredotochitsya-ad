@@ -1,0 +1,14 @@
+:root.theme-dark {
+  --page-bg: #010028;
+  --page-cover: url(../images/cover-image-dark.png);
+  --ink: #f1eef6;
+  --label: #ff0070;
+  --marker: #ff0070;
+  --brand: #db00ff;
+  --brand-shadow: #ff0070;
+  --marker-bg: #ff0070;
+  --marker-ink: #000028;
+  --frame: #ff0070;
+  --control-hover: rgb(255 0 112 / 40%);
+  --rec-visible: flex;
+}
